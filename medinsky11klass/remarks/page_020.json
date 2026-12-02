@@ -7,10 +7,8 @@
       500,
       450
     ],
-    "draft": true,
     "category": "evidence",
     "tags": [
-      "draft",
       "confidence:high",
       "source-selection",
       "cat:evidence"
@@ -24,10 +22,8 @@
       500,
       835
     ],
-    "draft": true,
     "category": "apparatus",
     "tags": [
-      "draft",
       "confidence:high",
       "framing",
       "loaded-question",
@@ -42,10 +38,8 @@
       400,
       1000
     ],
-    "draft": true,
     "category": "evidence",
     "tags": [
-      "draft",
       "confidence:high",
       "source-selection",
       "cat:evidence"

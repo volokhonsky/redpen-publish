@@ -7,10 +7,8 @@
       400,
       1090
     ],
-    "draft": true,
     "category": "sides",
     "tags": [
-      "draft",
       "confidence:medium",
       "contested-as-settled",
       "false-cause",
@@ -26,10 +24,8 @@
       400,
       630
     ],
-    "draft": true,
     "category": "evidence",
     "tags": [
-      "draft",
       "confidence:high",
       "omission",
       "tc-moscow-as-country",
@@ -44,10 +40,8 @@
       500,
       940
     ],
-    "draft": true,
     "category": "apparatus",
     "tags": [
-      "draft",
       "confidence:high",
       "contradiction",
       "tc-cheerful-summary",
